@@ -50,5 +50,11 @@ The fixes are proposed, not applied. The public receipts bucket shown on the sta
 | A runbook card, for the double payouts | ![runbook](05-runbook-card.png) |
 | The top two findings, each quoting its row on the status page | ![findings](06-findings.png) |
 
+## What I learned
+- **Learn the landscape before changing anything.** The main lesson was not to jump in and start fixing. We got to know
+  the whole system first, identified the issues and wrote plans to correct them. No fixes have been made yet.
+- **Question how many documents you need.** The inventory, runbook and findings repeat a lot of the same information in
+  different forms. Next time I would look for a way to get the same clarity with fewer steps and fewer files.
+
 ---
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).

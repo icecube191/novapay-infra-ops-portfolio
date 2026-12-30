@@ -51,10 +51,12 @@ The fixes are proposed, not applied. The public receipts bucket shown on the sta
 | The top two findings, each quoting its row on the status page | ![findings](06-findings.png) |
 
 ## What I learned
-- **Learn the landscape before changing anything.** The main lesson was not to jump in and start fixing. We got to know
-  the whole system first, identified the issues and wrote plans to correct them. No fixes have been made yet.
-- **Question how many documents you need.** The inventory, runbook and findings repeat a lot of the same information in
-  different forms. Next time I would look for a way to get the same clarity with fewer steps and fewer files.
+- **Learn the landscape before you change anything.** We mapped what was there, identified the issues and planned how to
+  address each one. No fix has been run yet. Remediation comes next, once you know what you're touching.
+- **Your run won't look exactly like the demo.** Claude Code behaved a little differently when I switched modes, and I
+  saw more errors than I expected. Most were small hiccups that a follow-up prompt, or the agent itself, worked around.
+- **I'm not sure we needed every artifact.** The inventory, runbook and findings overlap. I'd prefer one concise source
+  of truth, with each document produced from it at the same time.
 
 ---
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).

@@ -3,6 +3,8 @@
 **Role:** Infrastructure & Operations Engineer · **Stack:** AWS · Claude Code · AI agents · AWS Systems Manager ·
 CloudWatch · Linux · Git/GitHub
 
+**Read the full story on Medium:** [The server that paid merchants twice](https://medium.com/@dave.maloney/the-server-that-paid-merchants-twice-what-my-ai-agents-found-on-an-undocumented-aws-platform-377b3795c2ea)
+
 ![Solution architecture](Architecture.png)
 
 *Adapted from the bootcamp's diagram to match my run.*

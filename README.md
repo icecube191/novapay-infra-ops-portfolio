@@ -45,6 +45,10 @@ The fixes are proposed, not applied. The public receipts bucket shown on the sta
 |---|---|
 | A plan from the agent, and my approval | ![plan](01-plan-and-go.png) |
 | The agents and `CLAUDE.md` in the repo | ![agents](02-agents-and-claude-md.png) |
+| The disk finding, with the read-only commands run through SSM and their output | ![ssm](03-ssm-commands.png) |
+| The payouts page: the same amount sent twice in the same second, once from each cron file | ![payouts](04-double-payouts.png) |
+| A runbook card, for the double payouts | ![runbook](05-runbook-card.png) |
+| The top two findings, each quoting its row on the status page | ![findings](06-findings.png) |
 
 ---
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).

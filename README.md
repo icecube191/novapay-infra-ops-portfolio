@@ -5,7 +5,7 @@ CloudWatch · Linux · Git/GitHub
 
 ![Solution architecture](Architecture.png)
 
-*The diagram is the course's reference version. My own run was in us-east-2, and its newest backup was 46 days old.*
+*Adapted from the bootcamp's diagram to match my run.*
 
 ## The problem
 NovaPay is a fictional payments company from a hands-on bootcamp, running for real in my own AWS account: a serverless
